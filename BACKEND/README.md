@@ -13,7 +13,7 @@ A full REST API built with **FastAPI** for managing technical support tickets, i
 - [Endpoints Disponibles](#endpoints-disponibles)
 - [Tecnologías Utilizadas](#tecnologías-utilizadas)
 
----
+----
 
 ## 🔧 Requisitos Previos
 
